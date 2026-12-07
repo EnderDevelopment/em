@@ -1,0 +1,11 @@
+[
+  {"entry": "item.enderdev:emerald_sword", "text": "Emerald Sword"},
+  {"entry": "item.enderdev:emerald_pickaxe", "text": "Emerald Pickaxe"},
+  {"entry": "item.enderdev:emerald_axe", "text": "Emerald Axe"},
+  {"entry": "item.enderdev:emerald_shovel", "text": "Emerald Shovel"},
+  {"entry": "item.enderdev:emerald_hoe", "text": "Emerald Hoe"},
+  {"entry": "item.enderdev:emerald_helmet", "text": "Emerald Helmet"},
+  {"entry": "item.enderdev:emerald_chestplate", "text": "Emerald Chestplate"},
+  {"entry": "item.enderdev:emerald_leggings", "text": "Emerald Leggings"},
+  {"entry": "item.enderdev:emerald_boots", "text": "Emerald Boots"}
+]

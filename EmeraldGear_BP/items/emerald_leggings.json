@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "enderdev:emerald_leggings",
+      "menu_category": {"category": "equipment"}
+    },
+    "components": {
+      "minecraft:icon": "enderdev_emerald_leggings",
+      "minecraft:display_name": "Emerald Leggings",
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {"slot": "slot.armor.legs", "protection": 6},
+      "minecraft:durability": {"max_durability": 555},
+      "minecraft:enchantable": {"slot": "armor_legs", "value": 14},
+      "minecraft:repairable": {"repair_items": [{"items": ["minecraft:emerald"], "repair_amount": "query.max_durability * 0.25"}]}
+    }
+  }
+}

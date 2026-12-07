@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "EmeraldGear_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "enderdev_emerald_sword": {"textures": "textures/items/emerald_sword"},
+    "enderdev_emerald_pickaxe": {"textures": "textures/items/emerald_pickaxe"},
+    "enderdev_emerald_axe": {"textures": "textures/items/emerald_axe"},
+    "enderdev_emerald_shovel": {"textures": "textures/items/emerald_shovel"},
+    "enderdev_emerald_hoe": {"textures": "textures/items/emerald_hoe"},
+    "enderdev_emerald_helmet": {"textures": "textures/items/emerald_helmet"},
+    "enderdev_emerald_chestplate": {"textures": "textures/items/emerald_chestplate"},
+    "enderdev_emerald_leggings": {"textures": "textures/items/emerald_leggings"},
+    "enderdev_emerald_boots": {"textures": "textures/items/emerald_boots"}
+  }
+}

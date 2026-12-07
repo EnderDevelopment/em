@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "enderdev:emerald_shovel",
+      "menu_category": {"category": "equipment"}
+    },
+    "components": {
+      "minecraft:icon": "enderdev_emerald_shovel",
+      "minecraft:display_name": "Emerald Shovel",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {"max_durability": 1561},
+      "minecraft:enchantable": {"slot": "shovel", "value": 14},
+      "minecraft:repairable": {"repair_items": [{"items": ["minecraft:emerald"], "repair_amount": "query.max_durability * 0.25"}]},
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {"block": {"tags": "q.any_tag('dirt', 'sand', 'gravel', 'grass', 'snow')"}, "speed": 8}
+        ]
+      },
+      "minecraft:tags": {"tags": ["minecraft:is_shovel"]}
+    }
+  }
+}

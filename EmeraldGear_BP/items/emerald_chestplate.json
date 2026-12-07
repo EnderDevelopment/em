@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:item": {
+    "description": {
+      "identifier": "enderdev:emerald_chestplate",
+      "menu_category": {"category": "equipment"}
+    },
+    "components": {
+      "minecraft:icon": "enderdev_emerald_chestplate",
+      "minecraft:display_name": "Emerald Chestplate",
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {"slot": "slot.armor.chest", "protection": 8},
+      "minecraft:durability": {"max_durability": 592},
+      "minecraft:enchantable": {"slot": "armor_torso", "value": 14},
+      "minecraft:repairable": {"repair_items": [{"items": ["minecraft:emerald"], "repair_amount": "query.max_durability * 0.25"}]}
+    }
+  }
+}

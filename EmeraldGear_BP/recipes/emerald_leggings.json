@@ -1,0 +1,10 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {"identifier": "enderdev:emerald_leggings_recipe"},
+    "tags": ["crafting_table"],
+    "pattern": ["EEE", "E E", "E E"],
+    "key": {"E": {"item": "minecraft:emerald"}},
+    "result": {"item": "enderdev:emerald_leggings"}
+  }
+}
